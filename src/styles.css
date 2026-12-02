@@ -242,6 +242,19 @@ p { margin: 0.7em 0; }
   overflow-x: auto;
   margin: 0.9em 0;
 }
+.code-block {
+  font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.45;
+  background: var(--note);
+  border: 1px solid var(--note-line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  margin: 0.9em 0;
+  white-space: pre;
+  color: var(--ink);
+}
 .md-table {
   width: 100%;
   border-collapse: collapse;
