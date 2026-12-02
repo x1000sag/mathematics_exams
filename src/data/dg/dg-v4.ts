@@ -123,7 +123,7 @@ $$u=x^2+yz+C,\qquad A=2$$
     id: 'dg-4-6',
     group,
     nav: 'Задача 6',
-    title: 'Поток $z\mathbf k$',
+    title: 'Поток $z\\mathbf k$',
     kicker: 'Вариант 4 · блок C',
     body: String.raw`
 ## Условие

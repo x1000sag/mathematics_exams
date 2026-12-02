@@ -51,7 +51,7 @@ $$\operatorname{grad}u=(2,-1,1),\quad \mathbf e=\dfrac{1}{\sqrt6}(2,-1,1)$$
     id: 'dg-2-3',
     group,
     nav: 'Задача 3',
-    title: 'Векторные линии $y\mathbf i-xy\mathbf j$',
+    title: 'Векторные линии $y\\mathbf i-xy\\mathbf j$',
     kicker: 'Вариант 2 · блок B',
     body: String.raw`
 ## Условие
