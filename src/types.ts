@@ -21,3 +21,4 @@ export type Block =
     }
   | { kind: 'fig'; name: string }
   | { kind: 'table'; header: string[]; rows: string[][] }
+  | { kind: 'pre'; text: string }

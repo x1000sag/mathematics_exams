@@ -25,6 +25,15 @@ test.describe('db exam rendering', () => {
     await expect(section.locator('.katex').first()).toBeVisible()
   })
 
+  test('B+ tree cheatsheet renders ASCII diagram in a pre block', async ({ page }) => {
+    await openDbPage(page, 'db-btree')
+    const section = page.locator('#page-db-btree')
+    const pre = section.locator('pre.code-block')
+    await expect(pre).toBeVisible()
+    await expect(pre).toContainText('корень')
+    await expect(section).not.toContainText('```')
+  })
+
   test('variant ticket blocks render', async ({ page }) => {
     await openDbPage(page, 'db-1-01')
     const ticket = page.locator('#page-db-1-01')

@@ -93,6 +93,19 @@ function parseLines(
       continue
     }
 
+    if (trimmed.startsWith('```')) {
+      flush()
+      i += 1
+      const preLines: string[] = []
+      while (i < end && !lines[i].trim().startsWith('```')) {
+        preLines.push(lines[i])
+        i += 1
+      }
+      if (i < end) i += 1
+      blocks.push({ kind: 'pre', text: preLines.join('\n') })
+      continue
+    }
+
     if (trimmed.startsWith('::fig ')) {
       flush()
       blocks.push({ kind: 'fig', name: trimmed.slice(6).trim() })
@@ -324,6 +337,13 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
         }
         if (block.kind === 'math') return <MathTex key={index} tex={block.tex} display />
         if (block.kind === 'fig') return <Figure key={index} name={block.name} />
+        if (block.kind === 'pre') {
+          return (
+            <pre key={index} className="code-block">
+              {block.text}
+            </pre>
+          )
+        }
         if (block.kind === 'table') {
           return (
             <div key={index} className="table-wrap">
