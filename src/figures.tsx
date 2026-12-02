@@ -437,6 +437,40 @@ const figures: Record<string, { caption: string; node: React.ReactNode }> = {
       )
     })(),
   },
+  'dg-gradient': {
+    caption: 'Градиент ⊥ поверхности уровня; стрелка — направление роста |grad u|. Производная по направлению — проекция на единичный l⁰.',
+    node: (
+      <Frame label="градиент" w={360} h={200}>
+        <ellipse cx={180} cy={110} rx={100} ry={42} fill={soft} stroke={ink} strokeWidth={2} />
+        <line x1={180} y1={110} x2={255} y2={52} stroke={accent} strokeWidth={2} />
+        <polygon points="255,52 245,58 248,48" fill={accent} />
+        <text x={218} y={62} fill={accent} fontSize={12}>
+          grad u
+        </text>
+        <text x={72} y={118} fill={ink} fontSize={12}>
+          u = C
+        </text>
+      </Frame>
+    ),
+  },
+  'dg-flux': {
+    caption: 'Поток через замкнутую S: при постоянной div поток = div · объём (Гаус). Стрелки — поле с div > 0 «выходит» наружу.',
+    node: (
+      <Frame label="поток" w={360} h={200}>
+        <circle cx={180} cy={105} r={68} fill={soft} stroke={ink} strokeWidth={2} />
+        <line x1={180} y1={35} x2={180} y2={8} stroke={accent} strokeWidth={2} />
+        <line x1={252} y1={105} x2={278} y2={105} stroke={accent} strokeWidth={2} />
+        <line x1={180} y1={175} x2={180} y2={198} stroke={accent} strokeWidth={2} />
+        <line x1={108} y1={105} x2={82} y2={105} stroke={accent} strokeWidth={2} />
+        <text x={188} y={24} fill={accent} fontSize={11}>
+          n
+        </text>
+        <text x={200} y={112} fill={ink} fontSize={12}>
+          S
+        </text>
+      </Frame>
+    ),
+  },
   orient: {
     caption: 'Для графика z = z(x, y) вектор (−z_x, −z_y, 1) смотрит вверх. Нижняя сторона — противоположный вектор.',
     node: (
