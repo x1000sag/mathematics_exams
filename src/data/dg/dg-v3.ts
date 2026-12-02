@@ -125,7 +125,7 @@ $$u=xy+yz+zx+C$$
     id: 'dg-3-6',
     group,
     nav: 'Задача 6',
-    title: 'Лаплас для $\ln r$',
+    title: 'Лаплас для $\\ln r$',
     kicker: 'Вариант 3 · блок E',
     body: String.raw`
 ## Условие

@@ -29,4 +29,18 @@ test.describe('dg exam', () => {
     await openDgPage(page, 'dg-1-1')
     await expect(page.locator('#page-dg-1-1 .katex').first()).toBeVisible()
   })
+
+  test('variant 2 task 3 title renders vector unit symbols', async ({ page }) => {
+    await openDgPage(page, 'dg-2-3')
+    const heading = page.locator('#page-dg-2-3 .article-head h2')
+    await expect(heading.locator('.katex')).toBeVisible()
+    await expect(heading).not.toHaveText(/mathbf/i)
+    await expect(heading).not.toHaveText(/ymathb/i)
+  })
+
+  test('answers matrix has seven columns in variant 4 row', async ({ page }) => {
+    await openDgPage(page, 'dg-answers')
+    const variantRow = page.locator('#page-dg-answers table.md-table tbody tr').last()
+    await expect(variantRow.locator('td')).toHaveCount(7)
+  })
 })

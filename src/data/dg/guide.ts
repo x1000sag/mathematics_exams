@@ -194,7 +194,7 @@ $$\operatorname{rot}(\operatorname{grad} u)\equiv 0,\qquad \operatorname{div}(\o
     id: 'dg-alg-gradient',
     group: 'Алгоритмы',
     nav: 'Градиент',
-    title: 'Алгоритм: $\operatorname{grad}$ и $\partial u/\partial \mathbf l$',
+    title: 'Алгоритм: $\\operatorname{grad}$ и $\\partial u/\\partial \\mathbf l$',
     kicker: 'Блок A',
     body: String.raw`
 **Вход:** $u(x,y,z)$, точка $M_0$, направление $\mathbf l$ или два поля для угла.
@@ -293,7 +293,7 @@ $$\operatorname{rot}(\operatorname{grad} u)\equiv 0,\qquad \operatorname{div}(\o
 | **1** | $(2,8,8)$, $5\sqrt2$ | $x^2+2y^2+2z^2=17$ | $x^2+y^2=C$ | $\operatorname{div}=3$ | $4\pi R^3$ | $u=x^2y+C$ |
 | **2** | $2\sqrt6/3$ | $\mathbf e=\frac{1}{\sqrt6}(2,-1,1)$ | $xy=C$ | $\operatorname{rot}=(0,0,0)$ | $12\pi$ | $2\pi$ |
 | **3** | $\cos\varphi=2\sqrt2/3$ | $xy=6$ | поток $4$ | $C=0$ | $u=xy+yz+zx$ | $\Delta u=0$ |
-| **4** | $\|\nabla z\|=1$ | $\mathbf n^0=(3/5,4/5,0)$ | соленоид. | $C=\pi R^2$ | $A=2$ | $8\pi$ |
+| **4** | $\lVert\nabla z\rVert=1$ | $\mathbf n^0=(3/5,4/5,0)$ | соленоид. | $C=\pi R^2$ | $A=2$ | $8\pi$ |
 
 Точные выкладки — в карточках задач.
 `,

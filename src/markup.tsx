@@ -266,6 +266,7 @@ function Callout({ block }: { block: Extract<Block, { kind: 'callout' }> }) {
         <span className="callout-kicker">
           <Inline text={block.title} />
         </span>
+        {' '}
         <span>Скрыто. Нажмите, когда будете сверять.</span>
       </button>
     )
