@@ -9,6 +9,11 @@ import { probVariant1 } from './prob/pt-v1'
 import { probVariant2 } from './prob/pt-v2'
 import { probVariant3 } from './prob/pt-v3'
 import { probVariant4 } from './prob/pt-v4'
+import { dbGuidePages } from './db/guide'
+import { dbVariant1 } from './db/db-v1'
+import { dbVariant2 } from './db/db-v2'
+import { dbVariant3 } from './db/db-v3'
+import { dbVariant4 } from './db/db-v4'
 
 export type Exam = {
   id: string
@@ -41,6 +46,26 @@ const probPages: Page[] = [
   ...probVariant4,
 ]
 
+const dbGroups = ['Подготовка', 'Шпаргалка', 'Вариант 1', 'Вариант 2', 'Вариант 3', 'Вариант 4']
+
+const dbPages: Page[] = [
+  ...dbGuidePages,
+  ...dbVariant1,
+  ...dbVariant2,
+  ...dbVariant3,
+  ...dbVariant4,
+]
+
+const examTabLabels: Record<string, string> = {
+  integrals: 'Интегралы',
+  prob: 'Теорвер',
+  db: 'Рубеж БД',
+}
+
+export function examTabLabel(id: string): string {
+  return examTabLabels[id] ?? id
+}
+
 export const exams: Exam[] = [
   {
     id: 'integrals',
@@ -57,6 +82,14 @@ export const exams: Exam[] = [
     brandSubtitle: 'Абсолютно непрерывные СВ, стандартные распределения, преобразования.',
     groups: probGroups,
     pages: probPages,
+  },
+  {
+    id: 'db',
+    brandKicker: 'К рубежу',
+    brandTitle: 'Базы данных',
+    brandSubtitle: 'Лекции 7–11: производительность, ACID, безопасность, РСУБД, NoSQL/CAP.',
+    groups: dbGroups,
+    pages: dbPages,
   },
 ]
 

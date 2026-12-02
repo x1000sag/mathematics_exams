@@ -1,1 +1,1 @@
-export { exams, examById, type Exam } from './exams'
+export { exams, examById, examTabLabel, type Exam } from './exams'

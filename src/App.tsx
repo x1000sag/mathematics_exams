@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { exams, examById } from './data'
+import { exams, examById, examTabLabel } from './data'
 import { Blocks, Inline, parse } from './markup'
 import { GuideContext } from './guide-context'
 import type { Page } from './types'
@@ -131,7 +131,7 @@ export default function App() {
                   className={item.id === examId ? 'exam-tab active' : 'exam-tab'}
                   onClick={() => switchExam(item.id)}
                 >
-                  {item.id === 'integrals' ? 'Интегралы' : 'Теорвер'}
+                  {examTabLabel(item.id)}
                 </button>
               ))}
             </div>
