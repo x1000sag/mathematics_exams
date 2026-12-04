@@ -26,6 +26,10 @@ test.describe('dg exam', () => {
     await expect(block.locator('.katex').first()).toBeVisible()
     await expect(block.locator('figure.fig')).toBeVisible()
 
+    await openDgPage(page, 'dg-alg-lines')
+    await expect(page.locator('#page-dg-alg-lines .katex').first()).toBeVisible()
+    await expect(page.locator('#page-dg-alg-lines table.md-table')).toBeVisible()
+
     await openDgPage(page, 'dg-1-1')
     await expect(page.locator('#page-dg-1-1 .katex').first()).toBeVisible()
   })
